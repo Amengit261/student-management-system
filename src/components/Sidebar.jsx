@@ -1,8 +1,9 @@
+import "./Sidebar.css";
 function Sidebar() {
   return (
-    <div>
+    <div  div clssName="Sidebar">
       <h1>School Mangemnt System</h1>
-      <nav>
+      <nav className="nav">
         <p>Dashboard</p>
         <p>Students</p>
         <p>Teachers</p>
